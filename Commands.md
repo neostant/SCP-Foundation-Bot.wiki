@@ -1,5 +1,3 @@
-## Commands
-
 ### !help
 -Lists every command and what they do. Probably more up-to-date than this wiki.
 
