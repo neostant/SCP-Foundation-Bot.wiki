@@ -1,1 +1,1 @@
-Welcome to the SCP-Foundation-Bot wiki!
+Wiki for the SCP Foundation bot. Add it to your server at [this link](https://bot.codercrazy.com)! We're adding more commands and features as people suggest them, so if you have a particular feature or command you want to add, [create a new issue](https://github.com/CoderCrazy1/SCP-Foundation-Bot/issues).
