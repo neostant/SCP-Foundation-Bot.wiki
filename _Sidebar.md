@@ -1,0 +1,1 @@
+Add to your server: https://bot.codercrazy.com
